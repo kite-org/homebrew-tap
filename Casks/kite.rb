@@ -1,6 +1,6 @@
 cask "kite" do
-  version "0.18.0"
-  sha256 "1e07396443d3f7425ab00e3d532e2f34738338b989e1f5a85f281bd42aca4e59"
+  version "0.22.0"
+  sha256 "81ddbffe509d2654a1706e3ee17827cec17fabbd42e818012bf738c25ac7ab6e"
 
   url "https://github.com/kite-org/kite/releases/download/v#{version}/kite-darwin-arm64.dmg"
   name "Kite"
